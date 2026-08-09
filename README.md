@@ -1,6 +1,14 @@
 # Zongzi-Skills
 粽子的 skill 仓库
 
+## 📥 下载
+
+不想克隆仓库？直接下载 zip 压缩包（含完整技能和全部素材）：
+
+- **deepseek-maid-meme.zip**（≈ 10.9 MB）→ [点此下载](https://github.com/ZONGZI-000/Zongzi-Skills/releases/download/v1.0.0/deepseek-maid-meme.zip)
+
+解压后把 `deepseek-maid-meme/` 文件夹放入技能目录即可使用。
+
 ## 安装方法
 
 本仓库每个技能都是标准的 **Agent Skill** 格式（一个目录 + 一份 `SKILL.md`），适用于 Claude Code、NewMax 等支持 Agent Skills 的客户端。
