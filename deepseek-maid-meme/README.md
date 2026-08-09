@@ -11,13 +11,18 @@
 
 ## 安装
 
-把 `deepseek-maid-meme/` 整个文件夹放入 NewMax 用户技能目录（牛马棚）：
+本技能是标准的 **Agent Skill** 格式（一个目录 + 一份 `SKILL.md`），任何支持 Agent Skills 的客户端均可直接识别，无需编译、无额外依赖。
 
-```
-~/.newmax/skills/deepseek-maid-meme/SKILL.md
-```
+把 `deepseek-maid-meme/` 整个文件夹复制到任意受支持的技能目录，然后**重启 / 重开会话**即可在对话中触发：
 
-放好后牛马棚会自动识别，直接在对话里说「把这个对话做成梗图」即可触发。
+| 环境 | 技能目录 |
+|------|----------|
+| **Claude Code · 用户级**（所有项目可用） | `~/.claude/skills/deepseek-maid-meme/` |
+| **Claude Code · 项目级**（仅当前项目） | `<项目目录>/.claude/skills/deepseek-maid-meme/` |
+| **NewMax · 用户技能库（牛马棚）** | `~/.newmax/skills/deepseek-maid-meme/` |
+| **Claude Desktop / 其他 Agent 客户端** | 放入其对应的 skills 目录，或按官方文档配置 |
+
+> 提示：如果某个环境没有 `skills` 目录，新建一个同名目录即可。放好后，像「把这个对话做成梗图」这样的请求即可触发本技能。
 
 ## 触发示例
 
