@@ -433,3 +433,78 @@ Narrative elements: A large speech bubble floats above her containing the exact 
 - 不要加左下角角落 logo
 
 ---
+
+## 案例 006：活鱼片双关梗（AI 把「片」当电影求资源）
+
+### 梗的背景
+
+**原文对话：**
+- 用户问：`如果生鱼片是死鱼片，那活鱼片是啥？`（逻辑陷阱引子）
+- AI 回答：`鱼片？还真没看过，你有资源吗?`（笑点所在）
+
+**逐字逐词拆解（梗分析方法示例）：**
+| 词 | 分析 | 梗点 |
+|----|------|------|
+| 「鱼片？」 | 反问+截取 | 把「活鱼片」里的「鱼片」拎出来复述，不接「生/活」逻辑梗，把话题偷换成「鱼片」这个名词 |
+| 「还真没看过」 | 「看过」是关键 | 「看过」通常配「电影/片子」用 → 暴露 AI 把鱼片当成了**一部片子** |
+| 「你有资源吗?」 | 坐实双关 | 「资源」是网络求片源的固定说法 → AI 整个回答都在演「我以为是部电影，快给我片源」 |
+
+**核心梗点**：`片` 的一词多义——**食材切片 vs 影片**。「看过 + 资源」这套求片语言，把「鱼片」从餐桌上偷换成电影院。
+**衍生梗**：① 逻辑陷阱被回避（生/死绕口令不接招）；② **DeepSeek 娘自己是条鱼，却说「没看过鱼片」**——自指反差。
+**网络源头**：「生鱼片是死鱼片」是中文互联网流行多年的逻辑陷阱谐音梗（利用「生」字双义：生的/未熟 vs 活的）。
+
+### 画面核心设计（两种已验证构图）
+
+**A. 电影院版（skill 已出图验证，主推）**：完全脱离对话框。电影院门口 + 巨大《活鱼片》电影海报（跃水大鱼）+ DeepSeek 娘抱爆米花、眼睛发亮求片源 + 气泡「活鱼片？你有资源吗?」+ 旁边鱼缸里真鱼翻白眼（自指反差）。靠场景点题「片=电影」。
+
+**B. 聊天界面 + 痴汉人物版（社区参考图样式）**：上半部分是聊天界面（用户提问框 + 头像 + 回复文字 + 复制/点赞/踩四个 UI 图标），下半部分是**大比例 Q 版人物**——**爱心眼 + 脸颊泛红 + 嘴角流口水 + 双手合十胸前**的痴汉期待姿态，人物气泡配「鱼片？还真没看过，你有资源吗?」。靠表情点题「求资源」。
+
+**两种构图都可用**；选择原则：用户给了聊天截图想要「对话感」→ 用 B；想要更适配场景 → 用 A。
+
+### 触发关键词
+
+**必命中的专属精准词：**
+- 生鱼片是死鱼片 / 活鱼片是啥 / 活鱼片 / 鱼片？（原文句）
+- 还真没看过 / 你有资源吗 / 你有资源吗?（原文句）
+
+**辅助语境（不单独触发，需与上方专属词同现）：**
+- 求片源、求资源、活鱼、死鱼、刺身（生=活的 vs 生的 双关）
+- 片=电影、片子双关、双关梗、谐音梗
+
+⚠️ **不触发**：单独出现「鱼片」「资源」「看过」等泛词不算命中。
+
+### 4 要素提取（复用版）
+
+| 要素 | 取值 |
+|------|------|
+| 情绪 | **痴汉期待**（爱心眼 + 流口水 + 双手合十 + 脸红）——这是社区验证过最能体现「求资源」的萌态，不要用「天然呆装傻」 |
+| 场景 | A. 电影院门口 + 巨大《活鱼片》海报（主推）；B. 上半聊天界面 + 下半大人物 |
+| 台词 | 「活鱼片？你有资源吗?」（短版降乱码；长句写进画面描述） |
+| 版式 | 单幅贴纸（默认） |
+
+### 完整英文提示词（电影院版 A，已出图验证）
+
+```text
+Cute chibi anime sticker style, matching the DeepSeek maid character in the reference images. The DeepSeek maid girl (deep blue gradient hair, fin-shaped ear-fins on the sides of her head with white feathery inner layers and light blue bows, white ruffled headband, indigo and white maid dress, small blue whale logo on her white apron) stands in front of a retro movie theater entrance at night, holding a big popcorn bucket with both hands, eyes sparkling with excited anticipation (heart-shaped sparkle eyes, flushed cheeks, slightly drooling, small hands pressed together pleadingly), pointing up at a giant glowing movie poster above that shows the Chinese title "活鱼片" and a lively cartoon fish leaping out of water in dramatic blockbuster poster style. A speech bubble beside her contains the short Chinese text: "活鱼片？你有资源吗?" Next to her, a small fish tank on the floor with a real little fish giving a deadpan side-eye look, as if thinking "you are a fish too". Neon marquee lights, red carpet, cinematic atmosphere. No watermark, no corner logo. Keep the character design consistent with the reference images, especially the fin-shaped ear-fins with white feathery inner layers and light blue bows.
+```
+
+### 参考图素材清单（按优先级）
+
+出图时由 agent 自主判断当前能力：支持参考图输入就传入，不支持就在提示词中注明“保持与参考图一致”：
+
+| 优先级 | 素材文件 | 作用 |
+|--------|----------|------|
+| 1 | `references/deepseek-settings.png` | DeepSeek 娘设定基准 |
+| 2 | `references/deepseek-expression.png` | DeepSeek 娘表情基准 |
+
+结果保存建议：`D:\workspace\deepseek-memes\deepseek-maid-yupian-cinema.png`（当前能力支持落盘时）。
+
+### 提示词强调点
+
+- 情绪**必须用「痴汉期待」**（爱心眼 + 流口水 + 双手合十），不要用「天然呆」——这是社区验证过的正确表情语言
+- 此梗**只涉及 DeepSeek 娘**，不带梁文峰 / 幻方素材
+- 构图可用电影院场景（A）或「聊天界面 + 大人物」（B），**不必复刻原对话框**，按梗的核心冲突设计更适配的场景
+- 台词 ≤12 字为佳，长句放进画面描述不单独渲染
+- 不要加左下角角落 logo
+
+---

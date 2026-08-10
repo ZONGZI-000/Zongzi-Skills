@@ -16,6 +16,7 @@
 | 惊讶 / 被抓 | shocked with mouth wide open, eyes huge, hands flying up to cheeks | in front of a screen with a big red warning popup | 红色警告框、爆炸星形「💥」、飘「⚠️」 |
 | 摆烂 / 躺平 | lying flat on the ground or on a desk, blank relaxed eyes, arms spread, totally given up | office floor / server room, messy papers | 飘「🍵」或「🛌」，状态佛系 |
 | 干饭 / 高兴 | beaming happy smile, holding a bowl or snack, cheeks flushed with joy | break room / kitchen corner of the office | 飘「🍜」「❤️」心形 |
+| 痴汉 / 眼馋 / 求资源 | star-struck eager expression, big heart-shaped sparkling eyes, flushed cheeks, slightly drooling at the mouth, small hands pressed together in a pleading gesture in front of her chest | in front of a glowing movie poster / content showcase / anything she craves | 飘「💖」和星星、嘴角流口水高光、眼睛高光放大 |
 | 疯狂刷屏 / 输出 | typing frantically, hands moving fast, focused excited expression, speed lines behind her | in front of a glowing terminal | 背景速度线、飘「⚡」「💬」 |
 
 ## 选取规则
