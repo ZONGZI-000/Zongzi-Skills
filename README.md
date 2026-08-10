@@ -5,7 +5,7 @@
 
 不想克隆仓库？直接下载 zip 压缩包（含完整技能和全部素材）：
 
-- **deepseek-maid-meme.zip**（≈ 10.9 MB）→ [点此下载](https://github.com/ZONGZI-000/Zongzi-Skills/releases/download/v1.0.0/deepseek-maid-meme.zip)
+- **deepseek-maid-meme.zip**（≈ 10.9 MB）→ [点此下载](https://github.com/ZONGZI-000/Zongzi-Skills/releases/download/v1.0.1/deepseek-maid-meme.zip)
 
 解压后把 `deepseek-maid-meme/` 文件夹放入技能目录即可使用。
 
